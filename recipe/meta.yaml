@@ -3,7 +3,7 @@
 
 package:
   name: r-paramhelpers
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab6859b2d12fc10b09f316ea673b781c5f167eda86b19e423dd6fd4f97462375
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
